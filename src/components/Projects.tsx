@@ -1,11 +1,22 @@
+"use client";
+
+import { motion } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 import { projects } from "../data/projects";
 
 const imageMap: Record<string, string> = {
   "Food Forward": "/projects/food-forward.png",
   "Crystals Chocolate Website": "/projects/crystals.png",
-  "QuickNotes": "/projects/quicknotes.png",
-  "Evidentia": "/projects/evidentia.png",
+  QuickNotes: "/projects/quicknotes.png",
+  Evidentia: "/projects/evidentia.png",
+};
+
+const slugMap: Record<string, string> = {
+  "Food Forward": "food-forward",
+  "Crystals Chocolate Website": "crystals-chocolate",
+  QuickNotes: "quicknotes",
+  Evidentia: "evidentia",
 };
 
 export default function Projects() {
@@ -16,10 +27,21 @@ export default function Projects() {
       </h2>
 
       <div className="premium-project-grid">
-        {projects.map((project) => (
-          <div
+        {projects.map((project, index) => (
+          <motion.div
             key={project.title}
             className="premium-project-card"
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{
+              duration: 0.5,
+              delay: index * 0.1,
+            }}
+            whileHover={{
+              y: -10,
+              scale: 1.02,
+            }}
           >
             <div className="project-image-wrapper">
               <Image
@@ -52,16 +74,22 @@ export default function Projects() {
               </p>
 
               <div className="project-links">
-                <a href={project.github}>
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   GitHub
                 </a>
 
-                <a href={project.live}>
-                  Live Demo
-                </a>
+                <Link
+                  href={`/projects/${slugMap[project.title]}`}
+                >
+                  View Case Study →
+                </Link>
               </div>
             </div>
-          </div>
+          </motion.div>
         ))}
       </div>
     </section>

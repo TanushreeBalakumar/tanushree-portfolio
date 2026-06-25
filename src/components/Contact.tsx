@@ -18,7 +18,7 @@ export default function Contact() {
         <h3>Email</h3>
 
         <a href="mailto:yourmail@gmail.com">
-          yourmail@gmail.com
+          tanushreebalakumar@gmail.com
         </a>
 
         <p>
