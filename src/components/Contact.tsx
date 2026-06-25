@@ -28,21 +28,28 @@ export default function Contact() {
 
       </div>
 
-      <form className="contact-form">
+      <form className="contact-form" action="https://formspree.io/f/xwvdloev"
+  method="POST">
 
         <input
           type="text"
+          name="name"
           placeholder="Your Name"
+          required
         />
 
         <input
           type="email"
+          name="email"
           placeholder="Your Email"
+          required
         />
 
         <textarea
           rows={6}
+          name="message"
           placeholder="Your Message"
+            required
         />
 
         <button type="submit">
