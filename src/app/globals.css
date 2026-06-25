@@ -301,3 +301,101 @@ body {
   }
 
 }
+
+.timeline {
+  margin-top: 50px;
+  border-left: 2px solid #38bdf8;
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -39px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #38bdf8;
+}
+
+.timeline-content {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.duration {
+  color: #94a3b8;
+  margin: 10px 0;
+}
+
+.contact-text {
+  margin-top: 20px;
+  color: #cbd5e1;
+}
+
+.contact-card {
+  margin-top: 30px;
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.contact-card a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.contact-form {
+  margin-top: 40px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: #1e293b;
+
+  border: 1px solid #334155;
+
+  color: white;
+
+  padding: 15px;
+
+  border-radius: 10px;
+}
+
+.contact-form button {
+  background: #38bdf8;
+
+  color: black;
+
+  border: none;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+.footer {
+  border-top: 1px solid #334155;
+
+  margin-top: 100px;
+
+  padding: 30px;
+
+  text-align: center;
+
+  color: #94a3b8;
+}
