@@ -29,6 +29,15 @@ export default function Hero() {
             repeat={Infinity}
           />
         </div>
+        <div className="hero-badges">
+          <span className="status-badge">
+            🟢 Open to Internships
+          </span>
+          <span className="location-badge">
+            📍 Chennai, Tamil Nadu, India
+          </span>
+
+        </div>
 
         <p className="hero-description">
           Passionate Information Technology student building
@@ -48,25 +57,19 @@ export default function Hero() {
 
         <div className="socials">
           <a
-            href="https://github.com"
+            href="https://github.com/TanushreeBalakumar"
             target="_blank"
           >
             GitHub
           </a>
 
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/tanushree-balakumar/"
             target="_blank"
           >
             LinkedIn
           </a>
 
-          <a
-            href="https://twitter.com"
-            target="_blank"
-          >
-            Twitter
-          </a>
         </div>
       </div>
 

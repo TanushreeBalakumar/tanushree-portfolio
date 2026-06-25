@@ -1,57 +1,79 @@
 export const projects = [
   {
     title: "Food Forward",
-    description:
-      "Food donation platform connecting donors with people in need.",
 
-    tech: ["Node.js", "MySQL", "JavaScript"],
+    description:
+      "A food donation platform connecting donors with people in need while reducing food waste.",
+
+    tech: [
+      "Node.js",
+      "MySQL",
+      "JavaScript",
+      "HTML",
+      "CSS",
+    ],
 
     outcome:
-      "Implemented authentication, admin dashboard, and donation tracking.",
+      "Built authentication, admin dashboard, donation management, and receiver search functionality.",
 
     github: "#",
     live: "#",
   },
 
   {
-    title: "StreetMart",
-    description:
-      "Vendor and supplier marketplace application.",
+    title: "Crystals Chocolate Website",
 
-    tech: ["Flutter", "Supabase"],
+    description:
+      "A premium chocolate brand website designed with modern UI and branding concepts.",
+
+    tech: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+    ],
 
     outcome:
-      "Streamlined inventory and supplier management.",
+      "Created a professional brand presence through engaging visuals and responsive design.",
 
     github: "#",
     live: "#",
   },
 
   {
-    title: "CareSync AI",
-    description:
-      "AI-powered ICU monitoring and prioritization platform.",
+    title: "QuickNotes",
 
-    tech: ["React", "Node.js", "AI"],
+    description:
+      "A Flutter-based notes application for quickly creating, editing, and organizing notes.",
+
+    tech: [
+      "Flutter",
+      "Dart",
+    ],
 
     outcome:
-      "Provides intelligent patient risk monitoring.",
+      "Provides a simple and efficient note-taking experience for mobile users.",
 
     github: "#",
     live: "#",
   },
 
   {
-    title: "Rockfall Prediction System",
-    description:
-      "AI-driven mining safety and risk prediction platform.",
+  title: "Evidentia",
 
-    tech: ["Python", "ML", "GIS"],
+    description:
+        "An AI-powered legal evidence management platform designed to organize, analyze, and streamline case-related evidence.",
+
+    tech: [
+        "React",
+        "Node.js",
+        "AI",
+        "Supabase",
+    ],
 
     outcome:
-      "Predicts slope failures and provides alerts.",
+        "Improves legal workflow efficiency through centralized evidence management and intelligent insights.",
 
     github: "#",
     live: "#",
-  },
+    },
 ];
