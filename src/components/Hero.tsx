@@ -10,7 +10,8 @@ export default function Hero() {
 
         <p className="greeting">👋 Hi, I'm</p>
 
-        <h1>Tanushree</h1>
+        <h1 className="hero-title">
+          Tanushree</h1>
 
         <div className="typing">
           <TypeAnimation

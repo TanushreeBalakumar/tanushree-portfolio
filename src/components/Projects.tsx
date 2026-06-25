@@ -4,22 +4,23 @@ export default function Projects() {
   return (
     <section id="projects" className="section">
 
-      <h2>Featured Projects</h2>
+      <h2 className="section-title">
+        Featured Projects
+      </h2>
 
-      <div className="projects-grid">
+      <div className="premium-project-grid">
 
         {projects.map((project) => (
-
           <div
             key={project.title}
-            className="project-card"
+            className="premium-project-card"
           >
 
-            <div className="project-image">
-              Project Image
+            <div className="project-banner">
+              {project.title}
             </div>
 
-            <div className="project-content">
+            <div className="project-body">
 
               <h3>{project.title}</h3>
 
@@ -54,7 +55,6 @@ export default function Projects() {
 
           </div>
         ))}
-
       </div>
     </section>
   );
